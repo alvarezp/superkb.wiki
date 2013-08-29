@@ -1,5 +1,3 @@
-[[Category:Configuration directives]]
-
 == Syntax ==
 KEY COMMAND ''key mask command icon [feedback]''
 
