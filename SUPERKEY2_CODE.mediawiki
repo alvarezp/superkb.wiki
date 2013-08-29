@@ -1,5 +1,3 @@
-[[Category:Configuration directives]]
-
 == Syntax ==
 SUPERKEY2_CODE ''code''
 
