@@ -1,0 +1,34 @@
+This is a .superkbrc configuration file based on Ubuntu 10.04 default programs and icons locations.
+
+<pre>
+FEEDBACK_HANDLER "notify-send --urgency normal -t 1000 --icon='gtk-info' ...\"
+WELCOME_CMD "notify-send --urgency normal -t 1000 --icon='gtk-info' 'Wop wop! Superkb'"
+DELAY 0.1
+DRAWKB_PAINTING_MODE FULL_SHAPE
+SUPERKEY_REPLAY 1
+SUPERKEY1_STRING Super_L
+SUPERKEY_RELEASE_CANCELS 0
+FEEDBACK_STRINGS_AUTOQUOTE 1 
+KEY COMMAND "p" 0 /usr/bin/gcalctool /usr/share/pixmaps/gnome-calc3.png "Calculator"
+KEY COMMAND "o" 0 /usr/bin/gedit /usr/share/icons/gnome/48x48/stock/generic/stock_edit.png "Gedit"
+KEY COMMAND "i" 0 /usr/bin/gnome-terminal /usr/share/pixmaps/gnome-term.png "Gnome Terminal"
+KEY COMMAND "l" 0 /usr/bin/f-spot /usr/share/icons/hicolor/48x48/apps/f-spot.png "F-spot"
+KEY COMMAND "k" 0 /usr/bin/oodraw /usr/share/icons/hicolor/48x48/apps/openofficeorg3-draw.png "OpenOffice.org Draw"
+KEY COMMAND "j" 0 /usr/bin/oowriter /usr/share/icons/hicolor/48x48/apps/openofficeorg3-writer.png "OpenOffice.org Writer"
+KEY COMMAND "h" 0 /usr/bin/ooimpress /usr/share/icons/hicolor/48x48/apps/openofficeorg3-impress.png "OpenOffice.org Impress"
+KEY COMMAND "g" 0 /usr/bin/oocalc /usr/share/icons/hicolor/48x48/apps/openofficeorg3-calc.png "OpenOffice.org Calc"
+KEY COMMAND "q" 0 /usr/bin/empathy /usr/share/icons/hicolor/48x48/apps/empathy.png "Empathy" 
+KEY COMMAND "w" 0 /usr/bin/firefox /usr/share/pixmaps/firefox.png "Firefox"
+KEY COMMAND "e" 0 /usr/bin/gwibber /usr/share/pixmaps/gnome-irc.png "Gwibber"
+KEY COMMAND "r" 0 /usr/bin/transmission /usr/share/icons/hicolor/48x48/apps/transmission.png "Transmission"
+KEY COMMAND "t" 0 /usr/bin/evolution /usr/share/icons/hicolor/48x48/apps/evolution.png "Evolution"
+KEY COMMAND "m" 0 /usr/bin/totem /usr/share/icons/hicolor/48x48/apps/totem.png "Totem"
+KEY COMMAND "n" 0 /usr/bin/brasero /usr/share/icons/hicolor/48x48/apps/brasero.png "Brasero"
+KEY COMMAND "b" 0 /usr/bin/pitivi /usr/share/icons/hicolor/48x48/apps/pitivi.png "Pitivi" 
+KEY COMMAND "v" 0 /usr/bin/rhythmbox /usr/share/icons/hicolor/48x48/apps/rhythmbox.png "Music Player"
+KEY COMMAND "1" 0 /usr/bin/software-center /usr/share/icons/hicolor/48x48/apps/softwarecenter.png "Ubuntu Software Center"
+KEY COMMAND "2" 0 /usr/bin/update-manager /usr/share/icons/gnome/32x32/apps/system-software-install.png "Update Manager"
+KEY COMMAND "3" 0 /usr/bin/gnome-system-monitor /usr/share/icons/gnome/32x32/apps/gnome-monitor.png "System Monitor"
+KEY COMMAND "9" 0 "/usr/bin/gnome-screensaver-command --lock" /usr/share/icons/hicolor/48x48/apps/gdu-smart-threshold.png "Screensaver Lock Screen" 
+KEY COMMAND "z" 0 /usr/bin/nautilus /usr/share/pixmaps/gnome-home.png "Nautilus"
+</pre>
