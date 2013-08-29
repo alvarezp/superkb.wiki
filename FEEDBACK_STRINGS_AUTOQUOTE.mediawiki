@@ -1,5 +1,3 @@
-[[Category:Configuration directives]]
-
 == Syntax ==
 FEEDBACK_STRINGS_AUTOQUOTE ''value''
 
