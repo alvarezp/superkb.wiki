@@ -1,0 +1,24 @@
+[[Category:Configuration directives]]
+
+== Syntax ==
+SUPERKEY2_CODE ''code''
+
+== Description ==
+Sets the second activator key.
+
+== Parameters ==
+; ''code'' (default 134, Super_R)
+: The key code representing the key to use as "activator".
+
+== Example ==
+; SUPERKEY2_CODE 74
+: Sets the second activator key to F8.
+
+== Notes ==
+Another way of setting the second activator key is to use [[SUPERKEY2_STRING]].
+Only two possible activator keys can be set. An activator key is the one that shows the hints while held down. The first activator key can be set using either [[SUPERKEY1_STRING]] or [[SUPERKEY1_CODE]].
+
+== See also ==
+* [[SUPERKEY2_STRING]]
+* [[SUPERKEY1_CODE]]
+* [[SUPERKEY1_STRING]]
