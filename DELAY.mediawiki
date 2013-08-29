@@ -1,0 +1,16 @@
+[[Category:Configuration directives]]
+
+== Syntax ==
+DELAY ''seconds''
+
+== Description ==
+Sets the delay for the keyboard to appear after holding down the Super key.
+
+== Parameters ==
+; ''seconds'' (default 0.5)
+: Delay in seconds. Numbers below 1 are accepted also.
+
+== Examples ==
+* DELAY 3
+* DELAY 0.2
+* DELAY 0
