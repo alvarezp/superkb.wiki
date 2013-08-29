@@ -1,0 +1,16 @@
+== Currently available channels ==
+
+; Community Wiki
+: This [[Main Page|Community Wiki]] should be the most up to date with the frequently asked questions and the documentation itself.
+
+; IRC (Internet Relay Chat)
+: The official real-time IRC support channel is #superkb on the [http://freenode.net/using_the_network.shtml Freenode network]. To enter, you can either use an IRC client like XChat and irssi or you can use the [http://webchat.freenode.net/?channels=superkb&uio=Mj10cnVlJjk9dHJ1ZSYxMT0yMzYa9 Freenode Webchat for Superkb] (remember to choose a nickname).
+
+; Bug tracking system
+: The [https://bugs.launchpad.net/superkb bug tracker] should be used to raise misbehaviors in Superkb and Requests For Enhancements (RFE) only.
+
+; Mailing list
+: If you can't find your question already answered in the [https://sourceforge.net/mailarchive/forum.php?forum_name=superkb-devel Superkb-devel mail archives] you should [https://lists.sourceforge.net/lists/listinfo/superkb-devel subscribe] to the mailing-list and post your question there. Also, patches should be sent to the mailing list for public review.
+
+; E-mail the project founder
+: As a very last resort, send an e-mail directly to the project founder: [mailto:alvarezp@alvarezp.ods.org alvarezp@alvarezp.ods.org].
