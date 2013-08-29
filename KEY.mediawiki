@@ -1,0 +1,7 @@
+The KEY directive binds a key to an action. There are currently two kinds of action: to open a document and to run an arbitrary command, each of which has its own separate manual page:
+
+; [[KEY DOCUMENT]] ''key mask document icon [feedback]''
+: Binds a key to open a document using the [[DOCUMENT_HANDLER|document handler]].
+
+; [[KEY COMMAND]] ''key mask command icon [feedback]''
+: Binds a key to run an arbitrary command.
