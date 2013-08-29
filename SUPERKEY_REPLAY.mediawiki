@@ -1,0 +1,17 @@
+== Syntax ==
+SUPERKEY_REPLAY ''value''
+
+== Description ==
+Sets whether the currently focused application should receive the key press of the Super key if hit and not used to launch anything.
+
+== Parameters ==
+; ''value'' (default 1)
+: 1 if the Super key should be replayed; 0 if not.
+
+== Examples ==
+* SUPERKEY_REPLAY 1
+* SUPERKEY_REPLAY 0
+
+== Notes ==
+* The Super key will be only sent once to the application.
+* If the keyboard was drawn, the Super key will not be replayed.
