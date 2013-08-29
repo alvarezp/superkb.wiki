@@ -9,6 +9,3 @@
 * It is possible to do "MODTYPE=y make configuration" to write the configuration file with statically linked modules, instead of dynamically linked modules.
 * Support for PREFIX and LIBDIRNAME variables in Makefile (for distributions).
 * Compilation fixed for some recent distributions that included a broken version of Pango-cairo (1.32.3-1.32.5)
-
-== Other changes ==
-* Manual page
