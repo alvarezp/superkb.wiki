@@ -1,5 +1,3 @@
-[[Category:Configuration directives]]
-
 == Syntax ==
 FOREGROUND ''r'' ''g'' ''b''
 
