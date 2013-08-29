@@ -1,5 +1,3 @@
-[[Category:Configuration directives]]
-
 == Syntax ==
 SUPERKEY_RELEASE_CANCELS ''value''
 
