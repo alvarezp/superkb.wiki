@@ -1,0 +1,21 @@
+== Syntax ==
+KEY DOCUMENT ''key mask document icon [feedback]''
+
+== Description ==
+Binds a key to a document to be opened using the [[document handler|DOCUMENT_HANDLER]].
+
+== Parameters ==
+; ''key''
+: Sets the key to use. Not all keys work at this moment, but letters and function keys (as in "F1" should work.
+
+; ''mask''
+: Is reserved for future use; just put a 0 in there.
+
+; ''document''
+: Is the document to open.
+
+; ''icon''
+: Is the ABSOLUTE location to the icon file to show on the keyboard.
+
+; ''feedback''
+: This optional string should appear with the line to be appended to the FEEDBACK_HANDLER.
