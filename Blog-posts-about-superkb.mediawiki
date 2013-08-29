@@ -1,0 +1,17 @@
+== In Spanish ==
+
+=== Superkb category in the original author's blog ===
+
+* [http://blog.alvarezp.org/categorias/superkb/ alvarezp » Superkb]
+
+=== Posts about Superkb on other blogs ===
+
+* [http://tonymoyoy.blogsome.com/2006/08/06/superkb/ Armando y GNU/Linux: Superkb]
+* [http://israel8a.blogspot.com/2009/11/superkb-paquetes-rpm-y-srpm-para-fedora.html Hackamole con Queso! - Isra Stuff: Superkb - Paquetes RPM y SRPM para Fedora 12]
+* [http://ubuntulife.wordpress.com/2010/11/24/superkb-bonito-lanzador-de-aplicaciones-mediante-la-tecla-super/ Ubuntu Life: SuperKb: Bonito lanzador de aplicaciones mediante la tecla “Super”]
+* [http://dark-engell.blogspot.com/2010/12/superkb.html DaRk EnGeLl - Blog: Superkb]
+* [http://maincore.freei.me/blog/?p=144 MainCore - Superkb Lanzador gráfico de Linux]
+
+== In English ==
+
+* None, so far. :-(
