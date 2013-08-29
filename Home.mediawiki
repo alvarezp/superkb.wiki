@@ -1,0 +1,32 @@
+<div style="border: 5px groove gray; border-radius: 5px; padding: 0.5em; margin: 0.5em; background: #eef; font-size: 150%;">The current Superkb version is <strong>[[Superkb 0.22|0.22]]</strong>. You can download it by <strong>[http://prdownloads.sourceforge.net/superkb/superkb-0.22.tar.gz?download clicking here]</strong></div>
+<div style="border: 5px groove gray; border-radius: 5px; padding: 0.5em; margin: 0.5em; background: #eef; font-size: 150%;">Superkb is now included in the Fedora repositories! If you use Fedora you can install it using <pre>yum install superkb</pre></div>
+
+[[File:0.22-flatkey.png|thumb|Superkb 0.22 with its new use of gradients. Painting method: FLAT_KEY.]] Thank you for trying out [http://superkb.sourceforge.net/ Superkb] and welcome to the new community Wiki.
+
+
+== Quick links ==
+
+* Bug tracking system: https://bugs.launchpad.net/superkb
+* Project website: http://superkb.sourceforge.net/
+* Development blog (in Spanish): http://blog.alvarezp.org/categorias/desarrollos/superkb/
+* Gitweb for the public development repository: http://superkb.git.sourceforge.net/git/gitweb.cgi?p=superkb/superkb
+* Superkb-devel mailing list: https://lists.sourceforge.net/lists/listinfo/superkb-devel
+
+== Documentation ==
+
+* [[Configuration files]]
+* [[Sample files]]
+* [[Blog posts about Superkb]], as other users might see, use and feel Superkb differently.
+
+== Support ==
+
+* [[FAQ]]
+* [[Support channels]]
+
+== Development ==
+
+* [[Changelog]]
+* [[People behind Superkb]]
+* [[Memory footprint]]
+* [[What's ready for the next version]]
+* [[Packaging requirements]]
