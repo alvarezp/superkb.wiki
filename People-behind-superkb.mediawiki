@@ -1,0 +1,17 @@
+;Octavio Alvarez ([http://blog.alvarezp.org/ alvarezp]), from [http://www.gultij.org/ GULTij], the Tijuana LUG:
+:* Project founder
+:* Developer
+:* Web site maintainer
+:* Community Wiki maintainer
+:* Bug tracking system maintainer
+:* Release maintainer
+
+;Rubén Guerra (rugebiker), from [http://www.gultij.org/ GULTij], the Tijuana LUG:
+:* Arch Linux [http://aur.archlinux.org/packages.php?ID=41935 AUR] package maintainer
+
+;Special thanks to:
+:* whatah (for providing the tokenizer code for the .superkbrc parser)
+:* oestrada (for providing the current CSS theme for the website)
+:* aduarte, from [http://www.gultij.org/ GULTij], the Tijuana LUG (for the continous discovery of bugs)
+:* [http://israel8a.blogspot.com/ isuraeru], from [http://www.gultij.org/ GULTij], the Tijuana LUG (for his help with the Fedora packages)
+:* #xlib at Freenode (for their help over the learning stage)
