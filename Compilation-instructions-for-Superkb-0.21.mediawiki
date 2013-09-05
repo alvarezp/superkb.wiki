@@ -1,0 +1,20 @@
+== Debian Lenny ==
+Installation on Debian Lenny is straighforward.
+
+su -c 'apt-get install libimlib2-dev libcairo-dev libpango1.0-dev libxft-dev x11proto-render-dev libxinerama-dev libxrender-dev'
+make force
+su -c 'make install'
+
+== Ubuntu Karmic ==
+Installation on Ubuntu Karmic is straighforward.
+
+sudo apt-get install libimlib2-dev libcairo-dev libpango1.0-dev libxft-dev x11proto-render-dev libxinerama-dev libxrender-dev
+make force
+sudo make install
+
+== Ubuntu Intrepid ==
+Installation on Ubuntu Intrepid is straighforward.
+
+sudo apt-get install libimlib2-dev libcairo-dev libpango1.0-dev libxft-dev x11proto-render-dev libxinerama-dev libxrender-dev
+make force
+sudo make install
