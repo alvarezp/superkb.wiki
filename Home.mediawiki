@@ -3,10 +3,10 @@ Welcome to the new community Wiki.
 
 == Quick links ==
 
-* Bug tracking system: https://bugs.launchpad.net/superkb
-* Project website: http://superkb.sourceforge.net/
+* Bug tracking system: https://github.com/alvarezp/superkb/issues
+* Project website: http://superkb.org/
 * Development blog (in Spanish): http://blog.alvarezp.org/categorias/desarrollos/superkb/
-* Gitweb for the public development repository: http://superkb.git.sourceforge.net/git/gitweb.cgi?p=superkb/superkb
+* Gitweb for the public development repository: https://github.com/alvarezp/superkb
 * Superkb-devel mailing list: https://lists.sourceforge.net/lists/listinfo/superkb-devel
 
 == Documentation ==
